@@ -1,0 +1,1 @@
+C:\Users\Konstantin\source\repos\MobileAppWeather\MobileAppWeather\MobileAppWeather.csproj;x64

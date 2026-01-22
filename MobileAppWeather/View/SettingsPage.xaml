@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MobileAppWeather.View.SettingsPage"
+             Title="Settings">
+
+    <VerticalStackLayout Spacing="25" Padding="30">
+        <HorizontalStackLayout>
+            <Label Text="Dark Theme" VerticalOptions="Center"/>
+            <Switch x:Name="ThemeSwitch"
+                    IsToggled="{Binding IsDarkTheme}"
+                    Toggled="OnThemeToggled"/>
+        </HorizontalStackLayout>
+
+        <HorizontalStackLayout>
+            <Label Text="Metric Units" VerticalOptions="Center"/>
+            <Switch x:Name="UnitsSwitch"
+                    IsToggled="{Binding IsMetric}"
+                    Toggled="OnUnitsToggled"/>
+        </HorizontalStackLayout>
+    </VerticalStackLayout>
+</ContentPage>
